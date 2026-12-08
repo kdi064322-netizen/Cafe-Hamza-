@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café Zellij | مقهى زليج – قهوة بنكهة مغربية</title>
+<meta name="description" content="مقهى عصري بروح مغربية: قهوة مختارة، حلويات طازجة، وطلب سريع عبر واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav">
+ <a class="brand" href="#top"><span>☕</span> Café <em>Zellij</em></a>
+ <button id="burger" aria-label="القائمة" aria-expanded="false">☰</button>
+ <ul id="links">
+  <li><a href="#about">من نحن</a></li><li><a href="#menu">القائمة</a></li>
+  <li><a href="#why">لماذا نحن</a></li><li><a href="#reviews">آراء الزبناء</a></li>
+  <li><a href="#book">احجز</a></li>
+ </ul>
+ <button class="cartbtn" id="openCart" aria-label="السلة">🛒 <b id="badge">0</b></button>
+</nav>
+
+<header class="hero" id="top">
+ <div class="hero-txt">
+  <span class="tag" id="status">…</span>
+  <h1>قهوة بنكهة <em>المغرب</em><br>ولحظة تستحق التوقف</h1>
+  <p>حبوب مختارة تُحمَّص يوميا، ووصفات مغربية أصيلة بلمسة عصرية. اطلب الآن وتصلك قهوتك ساخنة.</p>
+  <div class="cta"><a class="btn" href="#menu">اكتشف القائمة</a><a class="btn ghost" href="#book">احجز طاولة</a></div>
+ </div>
+ <div class="hero-art" aria-hidden="true">
+  <svg viewBox="0 0 300 300">
+   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3a65a"/><stop offset="1" stop-color="#8d4f1f"/></linearGradient></defs>
+   <path class="steam s1" d="M105 110c-18-20 18-30 0-52"/><path class="steam s2" d="M150 105c-18-22 18-34 0-60"/><path class="steam s3" d="M195 110c-18-20 18-30 0-52"/>
+   <ellipse cx="150" cy="248" rx="115" ry="20" fill="#2a1b13"/><ellipse cx="150" cy="240" rx="105" ry="16" fill="#f1e4d0"/>
+   <path d="M60 130h180c0 70-30 105-90 105s-90-35-90-105z" fill="#f6ede0"/><path d="M60 130h180c0 20-2 38-6 54-30 14-138 14-168 0-4-16-6-34-6-54z" fill="url(#g)" opacity=".18"/>
+   <ellipse cx="150" cy="130" rx="90" ry="14" fill="#3b2314"/><ellipse cx="150" cy="132" rx="72" ry="9" fill="#5a3418"/>
+   <path d="M238 150c40-6 40 52-6 52" fill="none" stroke="#f6ede0" stroke-width="14" stroke-linecap="round"/>
+  </svg>
+ </div>
+</header>
+
+<section id="about" class="sec reveal">
+ <div class="wrap two">
+  <div><h2>حكايتنا</h2><p class="lead">بدأنا بحلم صغير: مقهى يجمع بين دفء المقاهي المغربية القديمة وجودة قهوة المتخصصين.</p><p>نختار حبوبنا بعناية، ونحمّصها بأنفسنا، ونحضّر كل كوب بشغف. عندنا تجلس للدراسة، للعمل، أو لمجرد الاستمتاع بوقتك مع الأصدقاء.</p></div>
+  <div class="stats"><div><b data-n="12">0</b>سنة خبرة</div><div><b data-n="30">0</b>صنف على القائمة</div><div><b data-n="5000">0</b>زبون سعيد</div></div>
+ </div>
+</section>
+
+<section id="menu" class="sec dark">
+ <div class="wrap"><h2 class="c">قائمتنا</h2><p class="c sub">الأثمنة بالدرهم المغربي (د.م)</p>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="grid" id="items"></div>
+ </div>
+</section>
+
+<section id="why" class="sec reveal">
+ <div class="wrap"><h2 class="c">لماذا Café Zellij؟</h2>
+  <div class="cards">
+   <article><i>🌱</i><h3>حبوب مختارة</h3><p>نتعامل مع مزارع موثوقة ونحمّص بكميات صغيرة لنكهة أطزج.</p></article>
+   <article><i>🏺</i><h3>روح مغربية</h3><p>ديكور بالزليج والخشب ووصفات تقليدية كالمسمن والبغرير.</p></article>
+   <article><i>🛵</i><h3>طلب سريع</h3><p>أضف إلى السلة وأرسل طلبك عبر واتساب في ثوان.</p></article>
+  </div></div>
+</section>
+
+<section id="reviews" class="sec dark reveal">
+ <div class="wrap"><h2 class="c">ماذا يقول زبناؤنا</h2>
+  <div class="cards">
+   <blockquote>⭐⭐⭐⭐⭐<p>أحلى كابتشينو جربته، والأجواء هادئة للدراسة.</p><cite>— يوسف</cite></blockquote>
+   <blockquote>⭐⭐⭐⭐⭐<p>البغرير بالعسل رائع، والخدمة سريعة ولطيفة.</p><cite>— سلمى</cite></blockquote>
+   <blockquote>⭐⭐⭐⭐⭐<p>مكاني المفضل مع الأصدقاء، وطلب واتساب بسيط جدا.</p><cite>— أمين</cite></blockquote>
+  </div></div>
+</section>
+
+<section id="book" class="sec reveal">
+ <div class="wrap two">
+  <form id="resForm" class="box"><h2>احجز طاولتك</h2>
+   <input name="n" required placeholder="الاسم" aria-label="الاسم">
+   <div class="r2"><input name="d" type="date" required aria-label="التاريخ"><input name="t" type="time" required aria-label="الوقت"></div>
+   <select name="p" aria-label="عدد الأشخاص"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select>
+   <button class="btn" type="submit">أرسل الحجز عبر واتساب</button></form>
+  <div class="box info"><h2>أوقات العمل</h2><p>يوميا: 07:00 – 23:00</p><h2>العنوان</h2><p>شارع محمد الخامس، وسط المدينة</p><h2>للتواصل</h2><p>واتساب: <a id="phoneLink" href="#">+212 6 00 00 00 00</a></p></div>
+ </div>
+</section>
+
+<footer><b>Café Zellij</b> · قهوة بنكهة مغربية<small>© 2026 جميع الحقوق محفوظة</small></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="سلة الطلبات">
+ <div class="dh"><h3>🛒 سلتك</h3><button id="closeCart" aria-label="إغلاق">✕</button></div>
+ <div class="db" id="cartList"></div>
+ <div class="df"><div class="tot"><span>المجموع</span><b id="total">0 د.م</b></div>
+  <input id="cName" placeholder="الاسم" aria-label="الاسم"><input id="cNote" placeholder="الطاولة أو عنوان التوصيل" aria-label="ملاحظة">
+  <button class="btn" id="send">اطلب عبر واتساب</button><button class="lnk" id="clear">تفريغ السلة</button></div>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
